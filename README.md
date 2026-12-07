@@ -64,7 +64,6 @@ Citations 57 · h-index 4 · i10-index 2 (as of 2026-12-07)
 ## Projects
 - **Serverless Qwen3.8-27B on an Intel Panther Lake AI PC (Nota AI)** (2026), Inference Engine Lead — ~3-bit quantization, speculative decoding, Vulkan kernels: 5.9× decode, 2.9× prefill, 0.40× energy vs. stock llama.cpp.
 - **[K-EXAONE 236B MoE Optimization (Nota AI × LG AI Research × FuriosaAI)](https://blog.nota.ai/newsroom/k-exaone-moe-optimization)** (2026), Quantization Engineer — Optimized the 236B-parameter MoE model for FuriosaAI's data-center NPU via targeted precision analysis of degradation-prone sections — ~71% size reduction with ~99.2% accuracy retention (GPQA 79.80 / IFBench 68.98 / AIME25 88.57).
-- **Advanced CNC Machine Tool Diagnosis & Prognosis (KERI)** (2023), Lead Developer — Deep learning models for tool wear classification, anomaly detection, and RUL prognosis.
 
 ## Awards
 - Best Paper Award, KNU-EE Research Congress (2025) — A Novel VLM-Guided Diffusion Model for Remote Sensing Image Super-Resolution
