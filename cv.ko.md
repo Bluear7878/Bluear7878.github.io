@@ -64,11 +64,7 @@ Citations 57 · h-index 4 · i10-index 2 (as of 2026-12-07)
 ## Projects
 - **Intel Panther Lake AI PC 온디바이스 Qwen3.8-27B (Nota AI)** (2026), Inference Engine Lead — 약 3bit 양자화, speculative decoding, Vulkan kernel 최적화 — stock llama.cpp 대비 decode 5.9배, prefill 2.9배, 에너지 0.40배.
 - **[K-EXAONE 236B MoE 최적화 (Nota AI × LG AI Research × FuriosaAI)](https://blog.nota.ai/newsroom/k-exaone-moe-optimization)** (2026), Quantization Engineer — 성능 저하 구간 정밀 분석 기반 타깃 최적화로 236B MoE 모델을 FuriosaAI 데이터센터 NPU용으로 최적화 — 모델 크기 약 71% 감축, 정확도 약 99.2% 유지 (GPQA 79.80 / IFBench 68.98 / AIME25 88.57).
-- **LLM 추론 최적화 (Samsung Challenge)** (2024), Lead Developer — Torch-TensorRT 변환과 메모리 인지 동적 배칭으로 Phi-3 추론 가속 파이프라인 설계.
 - **첨단 CNC 공작기계 진단·예지 (한국전기연구원 KERI)** (2023), Lead Developer — 공구 마모 분류, 이상 감지, RUL 예지용 딥러닝 모델 개발 주도.
-- **AI 기반 지능형 CCTV (ABB 과제)** (2023), AI Optimization Engineer — LSTR 행동 감지 모델을 엣지 디바이스용으로 최적화 — Knowledge Distillation (TransKD)과 Deep Compression으로 25배 모델 압축.
-- **글로벌 기초연구실 (NRF 과제)** (2022), Participating Researcher — IRS 기반 통신 시스템을 위한 딥러닝 채널 추정 (CNN 디노이징, 자기지도학습) 개발.
-- **ML 기반 센서 데이터 분석 (JS System 과제)** (2022), Lead Developer — ML 기반 센서 feature-importance 추출 및 모델 성능 최적화 주도.
 
 ## Awards
 - Best Paper Award, KNU-EE Research Congress (2025) — A Novel VLM-Guided Diffusion Model for Remote Sensing Image Super-Resolution
