@@ -62,7 +62,7 @@ Citations 57 · h-index 4 · i10-index 2 (as of 2026-12-07)
   - LCTC teacher 로드가 ILPA의 loop별 activation 비트 배정을 재설정해 W4A6 설정이 모든 loop를 A4로 실행하던 결함 수정 — 수정 후 Ouro-2.6B W4A6 WikiText-2 perplexity 8.10 → 7.85 (#1)
 
 ## Projects
-- **Intel Panther Lake AI PC 온디바이스 Qwen3.8-27B (Nota AI)** (2026), Inference Engine Lead — 약 3bit 양자화, speculative decoding, Vulkan kernel 최적화 — stock llama.cpp 대비 decode 5.9배, prefill 2.9배, 에너지 0.40배.
+- **[Intel Panther Lake AI PC 온디바이스 Qwen3.8-27B (Nota AI)](https://www.linkedin.com/posts/neurips2026-intel-notaai-ugcPost-7536293078056304640-Xjch/)** (2026), Inference Engine Lead — 약 3bit 양자화, speculative decoding, Vulkan kernel 최적화 — stock llama.cpp 대비 decode 5.9배, prefill 2.9배, 에너지 0.40배. NeurIPS 2026 Intel AI Rooftop(시드니)에서 시연.
 - **[K-EXAONE 236B MoE 최적화 (Nota AI × LG AI Research × FuriosaAI)](https://blog.nota.ai/newsroom/k-exaone-moe-optimization)** (2026), Quantization Engineer — 성능 저하 구간 정밀 분석 기반 타깃 최적화로 236B MoE 모델을 FuriosaAI 데이터센터 NPU용으로 최적화 — 모델 크기 약 71% 감축, 정확도 약 99.2% 유지 (GPQA 79.80 / IFBench 68.98 / AIME25 88.57).
 
 ## Awards
