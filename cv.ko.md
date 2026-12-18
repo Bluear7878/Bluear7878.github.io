@@ -21,6 +21,7 @@ Citations 59 · h-index 4 · i10-index 2 (as of 2026-12-14)
 - **학사 (B.S.)** in 컴퓨터학부, 경북대학교 (KNU) (2013-03–2019-08)
 
 ## Publications
+- RECAP-KV: Single-Prefill Approximation of Reconstruction Importance for Reusable KV Cache Eviction. *International Conference on Learning Representations (ICLR)*, 2027. (게재 승인)
 - A Bi-Objective Framework for Scene Text Super-Resolution: Balancing Legibility and Fidelity. *Transactions on Machine Learning Research (TMLR)*, 2026. (게재 승인)
 - Pose-Agnostic and Instance-Aware Test-Time Adaptation for Monocular Depth Estimation in IoT. *IEEE Internet of Things Journal*, 2026. (게재 승인)
 - Memory- and Latency-Constrained Inference of Large Language Models via Adaptive Split Computing. *IEEE Transactions on Cloud Computing*, 2026. (Early Access 게재)
@@ -34,7 +35,6 @@ Citations 59 · h-index 4 · i10-index 2 (as of 2026-12-14)
 - Training spiking neural networks with an adaptive leaky integrate-and-fire neuron. *IEEE ICCE-Asia*, 2020.
 
 ## Preprints
-- RECAP-KV: Single-Prefill Approximation of Reconstruction Importance for Reusable KV Cache Eviction. [OpenReview](https://openreview.net/forum?id=y5WiK71CrM), 2026.
 - Why Should the Server Do It All?: A Scalable, Versatile, and Model-Agnostic Framework for Server-Light DNN Inference over Massively Distributed Clients via Training-Free Intermediate Feature Compression. [arXiv:2511.11608](https://arxiv.org/abs/2511.11608), 2025.
 - Range Asymmetric Numeral Systems-Based Lightweight Intermediate Feature Compression for Split Computing of Deep Neural Networks. [arXiv:2511.11664](https://arxiv.org/abs/2511.11664), 2025.
 
