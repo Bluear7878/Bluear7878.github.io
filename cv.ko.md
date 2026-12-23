@@ -14,6 +14,8 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
   - FuriosaAI 고객사 담당 Technical Lead (2026-04 ~ 현재): 고객사 기술 대응, 직접 개발한 양자화 툴 납품.
   - Nota LLM/VLM 양자화 플랫폼 개발: PTQ 알고리즘(GPTQ, AWQ, SmoothQuant, 회전 기반), KV-cache 양자화, 저비트 export(NVFP4, GGUF).
   - LLM·VLM·MoE·임베딩·비디오 디퓨전 모델의 지원 및 평가 범위 확장.
+  - Intel Panther Lake AI PC 온디바이스 Qwen3.8-27B 추론 엔진 리드: llama.cpp 엔진 수정 (Vulkan kernel, speculative decoding)으로 stock llama.cpp 대비 decode 5.9배.
+  - KV-cache eviction 연구 (RECAP-KV, ICLR 2027, 공동 제1저자): 128K 토큰에서 가장 강한 baseline 대비 prefill·scoring 시간 37–46% 단축, paged KV 저장 구조의 vLLM 시제품에서 검증.
 
 ## Education
 - **박사 (Ph.D.)** in 인공지능학과, 경북대학교 (KNU) (2021-08–2026-02)
@@ -21,7 +23,7 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
 - **학사 (B.S.)** in 컴퓨터학부, 경북대학교 (KNU) (2013-03–2019-08)
 
 ## Publications
-- RECAP-KV: Single-Prefill Approximation of Reconstruction Importance for Reusable KV Cache Eviction. *International Conference on Learning Representations (ICLR)*, 2027. (게재 승인)
+- RECAP-KV: Single-Prefill Approximation of Reconstruction Importance for Reusable KV Cache Eviction. *International Conference on Learning Representations (ICLR)*, 2027. (게재 승인, 공동 제1저자)
 - A Bi-Objective Framework for Scene Text Super-Resolution: Balancing Legibility and Fidelity. *Transactions on Machine Learning Research (TMLR)*, 2026. (게재 승인)
 - Pose-Agnostic and Instance-Aware Test-Time Adaptation for Monocular Depth Estimation in IoT. *IEEE Internet of Things Journal*, 2026. (게재 승인)
 - Memory- and Latency-Constrained Inference of Large Language Models via Adaptive Split Computing. *IEEE Transactions on Cloud Computing*, 2026. (Early Access 게재)
@@ -74,7 +76,7 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
 ## Skills
 - **연구**: 모델 양자화, KV-cache 압축, 디퓨전/LLM 추론 가속, split computing, 초해상도, 롱컨텍스트 평가
 - **프로그래밍**: Python, C++, CUDA C, MATLAB
-- **프레임워크·도구**: PyTorch, HuggingFace Transformers, TensorRT, Triton, flash-attn, Docker, Git, LaTeX
+- **프레임워크·도구**: PyTorch, HuggingFace Transformers, vLLM, llama.cpp, Vulkan, TensorRT, Triton, flash-attn, Docker, Git, LaTeX
 - **방법론**: 사전등록, claims ledger, freeze 규율
 
 ## Languages

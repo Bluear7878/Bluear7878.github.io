@@ -14,6 +14,8 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
   - Technical Lead for the FuriosaAI customer account (Apr 2026 – present): handle technical engagement with the customer and deliver a self-developed quantization tool.
   - Develop Nota's LLM/VLM quantization platform: post-training quantization (GPTQ, AWQ, SmoothQuant, rotation-based), KV-cache quantization, and low-bit export (NVFP4, GGUF).
   - Extend model support and evaluation across LLM, VLM, MoE, embedding and video-diffusion models.
+  - Inference Engine Lead for on-device Qwen3.8-27B on an Intel Panther Lake AI PC: modified the llama.cpp engine (Vulkan kernels, speculative decoding) for 5.9× faster decoding than stock llama.cpp.
+  - KV-cache eviction research (RECAP-KV, ICLR 2027, co-first author): 37–46% lower prefill-and-scoring time than the strongest baseline at 128K tokens; retention validated in a vLLM prototype with paged KV storage.
 
 ## Education
 - **Ph.D.** in Artificial Intelligence, Kyungpook National University (KNU) (2021-08–2026-02)
@@ -21,7 +23,7 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
 - **B.S.** in Computer Science, Kyungpook National University (KNU) (2013-03–2019-08)
 
 ## Publications
-- RECAP-KV: Single-Prefill Approximation of Reconstruction Importance for Reusable KV Cache Eviction. *International Conference on Learning Representations (ICLR)*, 2027. (Accepted)
+- RECAP-KV: Single-Prefill Approximation of Reconstruction Importance for Reusable KV Cache Eviction. *International Conference on Learning Representations (ICLR)*, 2027. (Accepted, co-first author)
 - A Bi-Objective Framework for Scene Text Super-Resolution: Balancing Legibility and Fidelity. *Transactions on Machine Learning Research (TMLR)*, 2026. (Accepted)
 - Pose-Agnostic and Instance-Aware Test-Time Adaptation for Monocular Depth Estimation in IoT. *IEEE Internet of Things Journal*, 2026. (Accepted)
 - Memory- and Latency-Constrained Inference of Large Language Models via Adaptive Split Computing. *IEEE Transactions on Cloud Computing*, 2026. (Early Access)
@@ -74,7 +76,7 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
 ## Skills
 - **Research**: model quantization, KV-cache compression, diffusion/LLM inference acceleration, split computing, super-resolution, long-context evaluation
 - **Programming**: Python, C++, CUDA C, MATLAB
-- **Frameworks & Tools**: PyTorch, HuggingFace Transformers, TensorRT, Triton, flash-attn, Docker, Git, LaTeX
+- **Frameworks & Tools**: PyTorch, HuggingFace Transformers, vLLM, llama.cpp, Vulkan, TensorRT, Triton, flash-attn, Docker, Git, LaTeX
 - **Methodology**: preregistration, claims ledger, freeze discipline
 
 ## Languages
