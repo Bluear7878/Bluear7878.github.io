@@ -38,6 +38,9 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
 - Why Should the Server Do It All?: A Scalable, Versatile, and Model-Agnostic Framework for Server-Light DNN Inference over Massively Distributed Clients via Training-Free Intermediate Feature Compression. [arXiv:2511.11608](https://arxiv.org/abs/2511.11608), 2025.
 - Range Asymmetric Numeral Systems-Based Lightweight Intermediate Feature Compression for Split Computing of Deep Neural Networks. [arXiv:2511.11664](https://arxiv.org/abs/2511.11664), 2025.
 
+## Patents
+- 무손실 압축 기법을 이용한 딥러닝 경량화 시스템 및 그 방법. *대한민국 특허 제10-3063258호* (2026-12-10 등록, 2022-04-29 출원). J.-M. Kang, M. Sung — 경북대학교 산학협력단
+
 ## Open Source
 - **Nunchaku** (`nunchux-ai/nunchaku`) — Core Contributor · 2025 – 2026-02 · 9 merged PRs
   *4-bit 신경망용 CUDA 가속 엔진 (ICLR 2025 Spotlight, 3.9k+ stars)*

@@ -38,6 +38,9 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
 - Why Should the Server Do It All?: A Scalable, Versatile, and Model-Agnostic Framework for Server-Light DNN Inference over Massively Distributed Clients via Training-Free Intermediate Feature Compression. [arXiv:2511.11608](https://arxiv.org/abs/2511.11608), 2025.
 - Range Asymmetric Numeral Systems-Based Lightweight Intermediate Feature Compression for Split Computing of Deep Neural Networks. [arXiv:2511.11664](https://arxiv.org/abs/2511.11664), 2025.
 
+## Patents
+- System and Method for Lightweighting Deep Learning Using Lossless Compression. *KR Patent 10-3063258* (registered 2026-12-10, filed 2022-04-29). J.-M. Kang, M. Sung — Kyungpook National University Industry-Academic Cooperation Foundation
+
 ## Open Source
 - **Nunchaku** (`nunchux-ai/nunchaku`) — Core Contributor · 2025 – 2026-02 · 9 merged PRs
   *CUDA acceleration engine for 4-bit neural networks (ICLR 2025 Spotlight, 3.9k+ stars)*
