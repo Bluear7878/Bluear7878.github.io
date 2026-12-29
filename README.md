@@ -67,6 +67,7 @@ Citations 60 · h-index 4 · i10-index 2 (as of 2026-12-21)
   - Fixed the LCTC teacher load resetting the ILPA per-loop activation-bit allocation, which ran the W4A6 configs at A4 in every loop; Ouro-2.6B W4A6 WikiText-2 perplexity 8.10 → 7.85 (#1)
 
 ## Projects
+- **[RECAP-KV: Reusable KV-Cache Compression (Nota AI)](https://n.news.naver.com/article/008/0005461244?sid=101)** (2026), Co-First Author — Cuts KV-cache storage by 70% so the same memory holds over 3× as many documents (estimate), with at most a 4.1-point drop in the 12-task mean score across 6 models. ICLR 2027; covered by Money Today (Dec 29, 2026).
 - **[Serverless Qwen3.8-27B on an Intel Panther Lake AI PC (Nota AI)](https://www.linkedin.com/posts/neurips2026-intel-notaai-ugcPost-7536293078056304640-Xjch/)** (2026), Inference Engine Lead — ~3-bit quantization, speculative decoding, Vulkan kernels: 5.9× decode, 2.9× prefill, 0.40× energy vs. stock llama.cpp. Showcased at the Intel AI Rooftop, NeurIPS 2026 (Sydney).
 - **[K-EXAONE 236B MoE Optimization (Nota AI × LG AI Research × FuriosaAI)](https://blog.nota.ai/newsroom/k-exaone-moe-optimization)** (2026), Quantization Engineer — Optimized the 236B-parameter MoE model for FuriosaAI's data-center NPU via targeted precision analysis of degradation-prone sections — ~71% size reduction with ~99.2% accuracy retention (GPQA 79.80 / IFBench 68.98 / AIME25 88.57).
 
